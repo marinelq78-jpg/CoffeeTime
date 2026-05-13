@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meniu - Coffee Time</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f5f1;
+    color:#4b3b33;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:50px 8% 20px;
+}
+
+header h1{
+    font-size:48px;
+    color:#5c4338;
+}
+
+header p{
+    color:#7b6a61;
+    margin-top:10px;
+}
+
+.back{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#c49a8a;
+}
+
+/* MENU */
+
+.menu{
+    padding:40px 6%;
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+}
+
+.category h2{
+    font-size:26px;
+    margin-bottom:20px;
+    border-left:5px solid #d8b4a0;
+    padding-left:12px;
+    color:#5c4338;
+}
+
+/* GRID */
+
+.items{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+/* CARD */
+
+.item{
+    background:#fffdfb;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.item:hover{
+    transform:translateY(-5px);
+}
+
+.item img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.item-content{
+    padding:12px;
+}
+
+.item-content h3{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.item-content p{
+    font-size:13px;
+    color:#7b6a61;
+}
+
+.price{
+    margin-top:6px;
+    font-weight:600;
+    color:#5c4338;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+    header h1{
+        font-size:34px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Meniu Coffee Time</h1>
+    <p>Gusturi dulci, sărate și băuturi premium</p>
+
+    <a class="back" href="home.html">← Înapoi</a>
+</header>
+
+<section class="menu">
+
+<!-- 🍰 DULCE -->
+<div class="category">
+    <h2>Patiserie dulce</h2>
+
+    <div class="items">
+
+        <div class="item">
+            <img src="crissant.png">
+            <div class="item-content">
+                <h3>Croissant</h3>
+                <p>simplu / ciocolată / vanilie</p>
+                <div class="price">15 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="ecler.jpg">
+            <div class="item-content">
+                <h3>Ecler</h3>
+                <p>cremă vanilie / ciocolată</p>
+                <div class="price">18 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="choux la creme.jpg">
+            <div class="item-content">
+                <h3>Choux à la crème</h3>
+                <p>profiterol fin</p>
+                <div class="price">20 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="mille feuille.jpg">
+            <div class="item-content">
+                <h3>Mille-feuille</h3>
+                <p>foietaj + cremă fină</p>
+                <div class="price">25 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="tarta cu fructe.jpg">
+            <div class="item-content">
+                <h3>Tartă cu fructe</h3>
+                <div class="price">22 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="placinta cu mere.jpg">
+            <div class="item-content">
+                <h3>Plăcintă cu mere</h3>
+                <div class="price">18 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="strudel.jpg">
+            <div class="item-content">
+                <h3>Strudel</h3>
+                <p>mere / vișine</p>
+                <div class="price">20 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="gogogsi.jpg">
+            <div class="item-content">
+                <h3>Gogoși</h3>
+                <p>gem / cremă</p>
+                <div class="price">10 MDL</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- 🥨 SARAT -->
+<div class="category">
+    <h2>Patiserie sărată</h2>
+
+    <div class="items">
+
+        <div class="item">
+            <img src="placinta cu branza.jpg">
+            <div class="item-content">
+                <h3>Plăcintă cu brânză</h3>
+                <div class="price">20 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="covrigi.jpg">
+            <div class="item-content">
+                <h3>Covrigi</h3>
+                <p>susan / mac</p>
+                <div class="price">8 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="foietaj sunca.png">
+            <div class="item-content">
+                <h3>Foietaj șuncă</h3>
+                <div class="price">18 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="quiche.jpg">
+            <div class="item-content">
+                <h3>Quiche</h3>
+                <div class="price">25 MDL</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ☕ BAUTURI -->
+<div class="category">
+    <h2>Băuturi</h2>
+
+    <div class="items">
+
+        <div class="item">
+            <img src="espresso.jpg">
+            <div class="item-content">
+                <h3>Espresso</h3>
+                <div class="price">12 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="cappuccino.jpg">
+            <div class="item-content">
+                <h3>Cappuccino</h3>
+                <div class="price">18 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="latte.jpg">
+            <div class="item-content">
+                <h3>Latte</h3>
+                <div class="price">20 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="frappe.jpg">
+            <div class="item-content">
+                <h3>Frappé</h3>
+                <div class="price">22 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="ice coffee.jpg">
+            <div class="item-content">
+                <h3>Ice Coffee</h3>
+                <div class="price">18 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="suc natural.jpg">
+            <div class="item-content">
+                <h3>Suc natural</h3>
+                <div class="price">15 MDL</div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="limonada.jpg">
+            <div class="item-content">
+                <h3>Limonadă</h3>
+                <div class="price">16 MDL</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+</body>
+</html>
